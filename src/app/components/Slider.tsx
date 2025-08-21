@@ -63,7 +63,7 @@ const Slider = () => {
                                         {slide.title}
                                    </h1>
                                    <Link href={slide.url}>
-                                        <button className="rounded-md bg-black text-white py-3 px-6 text-sm md:text-base hover:bg-gray-50 transition-colors duration-300 hover:text-black hover:border-black border-2 border-gray-500">
+                                        <button className="rounded-md bg-black text-white py-3 px-6 text-sm md:text-base hover:bg-gray-50 transition-colors duration-300 hover:text-black hover:border-black border-2  hover:border-2">
                                              SHOP NOW
                                         </button>
                                    </Link>
