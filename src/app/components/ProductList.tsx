@@ -12,7 +12,7 @@ const ProductList = () => {
                               alt='Classic T-Shirt'
                               className="absolute object-cover rounded-md z-10 hover:opacity-0 transition-opacity ease duration-500"
                          />
-                         <Image src="https://images.unsplash.com/photo-1583743814966-8936f37f4678?w=600&auto=format&fit=crop&q=60"
+                         <Image src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
                               fill sizes="25vw"
                               alt='Classic T-Shirt Back'
                               className="absolute object-cover rounded-md"
