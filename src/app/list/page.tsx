@@ -1,5 +1,9 @@
 const ListPage = () => {
-  return <div>ListPage</div>;
+  return (
+    <div className="">
+      ListPage
+    </div>
+  )
 };
 
 export default ListPage;
